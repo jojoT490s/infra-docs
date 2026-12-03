@@ -1,0 +1,22 @@
+# Credentials and configuration
+.env
+*.env
+credentials.json
+iris_config.json
+wazuh_credentials.json
+
+# Databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python generated files
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Backups
+*.bak
+*.backup*
