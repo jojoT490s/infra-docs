@@ -1,0 +1,8 @@
+config.py
+cert_monitor.log
+*.log
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env

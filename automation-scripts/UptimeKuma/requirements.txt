@@ -1,0 +1,3 @@
+requests
+uptime-kuma-api
+dnspython
